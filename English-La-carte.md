@@ -17,7 +17,7 @@
 - **Meshtastic / MeshCore / Both** selector at the top of the panel. When switching network, the other network's traces are cleared.
 - **Legend and filters**: relays, clients, mute clients, trackers, unknown, inactive, MQTT gateways online, nodes in alert.
 - Area shown (menu at the top): the department, the department and its neighbours, a **French region** or the whole of France. The choice is kept between visits. You only see what the map receives: your MQTT broker's reach and, for MeshCore, the “Packets kept” setting (department, neighbours or national).
-- Click on a node: **detailed sheet** (info, telemetry, neighbours, “heard by”, frames, inferred configuration, range test).
+- Click on a node: **detailed sheet** (info, telemetry, neighbours, “heard by”, frames, inferred configuration, range test) and a **Statistics** tab: activity hour by hour over 1 to 30 days, packet types, SNR received directly, hop count to arrive, receivers that hear it most.
 
 ## Links
 - **Measured**: SNR received by gateways, neighbor info (NeighborInfo), traceroutes. Colour by SNR, adjustable period (*Links 24 h*).
@@ -68,6 +68,18 @@ The **Network** panel has a **My nodes** section: administered first (silent one
 
 ## Frozen GPS
 The map flags in the alerts a node that keeps sending its position while the GPS fix it announces is more than 30 min old: GPS without signal, unplugged antenna or broken module. A fixed-position relay that has never moved is not concerned.
+
+## Rain radar
+*Layers ▾ › Rain radar*: the latest radar image (RainViewer, free), updated every 10 minutes, over the map. Handy to follow a storm approaching relays or teams.
+
+## DFCI grid
+The French firefighters' DFCI grid (forests, rescue) is built into the map:
+- **Layers ▾ › DFCI grid**: the grid is shown according to zoom (100 km squares, 20 km squares, 2 km squares, then the 5 zones of 1 km when zoomed in), with each square's code.
+- **Coordinates**: wherever the map gives coordinates (right-click, node sheet, search), the point's **DFCI code** is shown with a *Copy* button (e.g. `HF20B2.1`).
+- **Search**: type a code (`HF20B2`, `HF20B2.1` or just `HF20`) in the search bar: the map centres on it and draws the square.
+- **Reports**: the message sent over LoRa and the log book also give the DFCI code.
+
+Reading the code: 2 letters (100 km square), 2 even digits (20 km square), a letter and a digit (2 km square), then `.1` to `.5` (zone: 1 north-west, 2 north-east, 3 south-east, 4 south-west, 5 centre). The computation follows the official grid (Lambert II étendu) and was checked against the grid published on data.gouv.fr.
 
 ## Right-click on a node
 A right-click (or long press on a phone) on a node, in a list or on the map, opens a menu:
