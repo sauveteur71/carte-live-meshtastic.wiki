@@ -1,0 +1,32 @@
+# Live map Meshtastic / MeshCore
+
+Real-time map, monitoring and **remote administration** of a [Meshtastic](https://meshtastic.org) and [MeshCore](https://meshcore.co.uk) network, regional or local. Born for a network in Haute-Loire (France), it can be installed for any area.
+
+## Where to start
+1. [[Installation|English-Installation]]: Docker, `.env`, setup wizard.
+2. [[Connect the network|English-Brancher le réseau]]: MQTT broker, channels.
+3. [[Connect a node|English-Connecter un module]]: Bluetooth, USB or IP address, and the [[agent|English-Agent Gaulix]].
+4. Discover [[the map|English-La carte]].
+
+## Using the map
+- [[The map|English-La carte]]: nodes, links, layers, message route, replay.
+- [[Messages|English-Messages]]: sending, acks, unread, sounds, alerts.
+- [[Coverage and sites|English-Couverture et sites]]: IGN terrain, high points, coverage plan, “what if…” simulation.
+- [[Topology and simulation|English-Topologie et simulation]]: link graph, breaking points, packet propagation.
+- [[Traffic control|English-Contrôle du trafic]]: overly chatty nodes, MQTT re-injection.
+
+## Administration
+- [[Remote programming|English-Programmation à distance]]: Meshtastic settings over LoRa, targeted read, templates, favorites, firmware 2.8.
+- [[Reports|English-Signalements]]: flooded road, fallen tree… placed on the map and sent over LoRa (Meshtastic waypoint compatible with Bipper / GerMaCrise, MeshCore message).
+- [[Teams|English-Équipes]]: encrypted channel per team, added or removed remotely on responders' nodes, new key, command-line equivalent.
+- [[MeshCore|English-MeshCore]]: companion, repeaters, traces, regions, MQTT republishing.
+- [[Accounts and security|English-Comptes et sécurité]]: roles, area managers, two-factor authentication, log.
+- [[PostgreSQL archive|English-Archive PostgreSQL]]: full history, retention, maximum size.
+- [[Versions and compatibility|English-Versions et compatibilité]]: supported firmware, Meshtastic 2.8.
+
+## Help
+- [[Troubleshooting|English-Dépannage]]: the most common problems and their solution.
+- [Latest version](https://github.com/sauveteur71/carte-live-meshtastic/releases/latest) · [Report a problem](https://github.com/sauveteur71/carte-live-meshtastic/issues)
+
+---
+*Live map created by F4GLD · [♥ Support the project](https://www.helloasso.com/associations/radioclub-du-velay/formulaires/2) (Radio-club du Velay)*
