@@ -20,10 +20,12 @@ Real-time map, monitoring and **remote administration** of a [Meshtastic](https:
 ## Administration
 - [[Remote programming|English-Programmation à distance]]: Meshtastic settings over LoRa, targeted read, templates, favorites, firmware 2.8.
 - [[Reports|English-Signalements]]: flooded road, fallen tree… placed on the map and sent over LoRa (Meshtastic waypoint compatible with Bipper / GerMaCrise, MeshCore message).
+- [[Growing the network|English-Faire-grandir-le-réseau]]: spot nodes set to another preset and invite them, public “Join the network” page with channel QR, rules and relays.
 - [[Teams|English-Équipes]]: encrypted channel per team, added or removed remotely on responders' nodes, new key, command-line equivalent.
 - [[MeshCore|English-MeshCore]]: companion, repeaters, traces, regions, MQTT republishing.
 - [[Accounts and security|English-Comptes et sécurité]]: roles, area managers, two-factor authentication, log.
 - [[PostgreSQL archive|English-Archive PostgreSQL]]: full history, retention, maximum size.
+- [[Home automation and monitoring|English-Domotique-et-supervision]]: Home Assistant, Node-RED (including sending a LoRa message), Prometheus / Grafana to watch the relays, Wi-Fi nodes found by mDNS.
 - [[Versions and compatibility|English-Versions et compatibilité]]: supported firmware, Meshtastic 2.8.
 
 ## Help

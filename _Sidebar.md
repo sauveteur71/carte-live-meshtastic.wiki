@@ -16,10 +16,12 @@
 - [[Programmation à distance]]
 - [[Équipes]]
 - [[Signalements]]
+- [[Faire grandir le réseau]]
 - [[MeshCore]]
 - [[Passerelle inter-réseaux]]
 - [[Comptes et sécurité]]
 - [[Archive PostgreSQL]]
+- [[Domotique et supervision]]
 
 **Aide**
 - [[Dépannage]]
