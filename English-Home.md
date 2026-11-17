@@ -26,6 +26,7 @@ Real-time map, monitoring and **remote administration** of a [Meshtastic](https:
 - [[Accounts and security|English-Comptes et sécurité]]: roles, area managers, two-factor authentication, log.
 - [[PostgreSQL archive|English-Archive PostgreSQL]]: full history, retention, maximum size.
 - [[Home automation and monitoring|English-Domotique-et-supervision]]: Home Assistant, Node-RED (including sending a LoRa message), Prometheus / Grafana to watch the relays, Wi-Fi nodes found by mDNS.
+- [[Amateur radio, APRS, ATAK|English-Radioamateurs-APRS-ATAK]]: LoRa APRS stations, licensed-mode nodes, KML export for ATAK, cable loss calculator, relay register.
 - [[Versions and compatibility|English-Versions et compatibilité]]: supported firmware, Meshtastic 2.8.
 
 ## Help
