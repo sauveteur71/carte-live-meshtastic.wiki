@@ -10,7 +10,7 @@ Real-time map, monitoring and **remote administration** of a [Meshtastic](https:
 3. [[Connect a node|English-Connecter un module]]: Bluetooth, USB or IP address, and the [[agent|English-Agent Gaulix]].
 4. Discover [[the map|English-La carte]].
 
-📸 **[[Screenshots|English-Aperçu-en-images]]**: the main screens in 17 pictures.
+📸 **[[Screenshots|English-Aperçu-en-images]]**: the main screens in 18 pictures.
 
 ## Using the map
 - [[The map|English-La carte]]: nodes, links, layers, message route, replay.
@@ -29,6 +29,8 @@ Real-time map, monitoring and **remote administration** of a [Meshtastic](https:
 - [[PostgreSQL archive|English-Archive PostgreSQL]]: full history, retention, maximum size.
 - [[Home automation and monitoring|English-Domotique-et-supervision]]: Home Assistant, Node-RED (including sending a LoRa message), Prometheus / Grafana to watch the relays, Wi-Fi nodes found by mDNS.
 - [[Amateur radio, APRS, ATAK|English-Radioamateurs-APRS-ATAK]]: LoRa APRS stations, licensed-mode nodes, KML export for ATAK, cable loss calculator, relay register.
+- [[Rivers and flood alerts|English-Rivières-et-alerte-crue]]: water levels from public gauging stations (Hub'Eau, like Vigicrues), fast-rise and threshold alerts.
+- [[LoRaWAN sensors|English-Capteurs-LoRaWAN]]: sensors of a The Things Network or ChirpStack application (level, weather, rain…), curves and threshold alerts.
 - [[Versions and compatibility|English-Versions et compatibilité]]: supported firmware, Meshtastic 2.8.
 
 ## Help

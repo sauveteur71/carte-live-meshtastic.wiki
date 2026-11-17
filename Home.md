@@ -10,7 +10,7 @@ Carte en temps réel, supervision et **administration à distance** d'un réseau
 3. [[Connecter un module]] : Bluetooth, USB ou adresse IP, et l'[[Agent Gaulix]].
 4. Découvrir [[La carte]].
 
-📸 **[[Aperçu en images|Aperçu-en-images]]** : les principaux écrans en 17 captures.
+📸 **[[Aperçu en images|Aperçu-en-images]]** : les principaux écrans en 18 captures.
 
 ## Utiliser la carte
 - [[La carte]] : nœuds, liaisons, couches, parcours d'un message, rejeu.
@@ -29,6 +29,8 @@ Carte en temps réel, supervision et **administration à distance** d'un réseau
 - [[Archive PostgreSQL]] : historique complet, conservation, taille maximale.
 - [[Domotique et supervision]] : Home Assistant, Node-RED (y compris envoyer un message LoRa), Prometheus / Grafana pour surveiller les relais, modules Wi-Fi retrouvés par mDNS.
 - [[Radioamateurs, APRS, ATAK|Radioamateurs-APRS-ATAK]] : stations LoRa APRS, nœuds en mode licencié, export KML pour ATAK, calculette des pertes de câble, registre des relais.
+- [[Rivières et alerte crue|Rivières-et-alerte-crue]] : hauteurs d'eau des stations publiques (Hub'Eau, comme Vigicrues), alertes de montée rapide et de seuil.
+- [[Capteurs LoRaWAN|Capteurs-LoRaWAN]] : capteurs d'une application The Things Network ou ChirpStack (niveau, météo, pluie…), courbes et alertes sur seuil.
 
 ## Aide
 
