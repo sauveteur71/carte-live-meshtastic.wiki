@@ -37,7 +37,14 @@ Dans *Messages*, un clic sur l'origine d'un message (📡 / 🌐) affiche son **
 - **Alertes** : nœud muet, batterie faible, canal saturé, passerelle hors ligne.
 - **Statistiques › Maintenance** : charge radio des relais, autonomie, firmwares, conseils de rôles.
 - **Historique** sur plus d'un an, **rejeu** des 24 dernières heures, **rapport hebdomadaire** (*Outils*).
-- **Santé de la carte** (*Réseau*) : processeur, mémoire, disque, base, MQTT.
+- **Santé de la carte** (*Réseau*) : processeur, mémoire, disque, base, MQTT, réactivité.
+  - **Gels** : la carte mesure chaque minute son plus long moment sans répondre. Alerte « attention » si elle se
+    fige plus de 1,5 s au moins 2 fois en 10 minutes, « critique » au-delà de 5 s d'un coup.
+  - **Tâches les plus lentes (dernière heure)** : chaque traitement est chronométré (message MQTT, état diffusé
+    toutes les 30 s, purge horaire, pages de l'API, minuteries). Le tableau donne la durée la plus longue, la
+    moyenne et le nombre d'exécutions. Une tâche qui dépasse souvent 500 ms fige la carte pour tous les visiteurs.
+  - **Gels récents** : heure, durée et tâche la plus longue de la minute (la suspecte). Une tâche « minuterie … »
+    est nommée d'après le fichier du programme qui l'a créée : indiquez ce nom en signalant un problème.
 
 ## Pour le joindre et responsable d'un nœud
 Fiche d'un nœud, onglet **Voisins**, rubrique **Pour le joindre** : par quelle station de la carte l'atteindre (module relié, modules en écoute, puis passerelles MQTT qui l'ont entendu) et dans quel état est la liaison : *direct, aller-retour prouvé*, *direct, sens retour non prouvé*, *N sauts* ou *hors de portée*. Entendre un nœud ne prouve pas qu'il nous entend : le retour est prouvé quand il nous liste dans son voisinage, qu'une traceroute revient ou qu'une liaison est mesurée dans l'autre sens. Une passerelle MQTT ne fait qu'écouter.
@@ -56,6 +63,16 @@ Une page publique (sans messages ni position exacte des particuliers) peut être
 - Le titre suit le réseau et le secteur choisis.
 - **🧭 Essayer la carte complète (démo)** ouvre, pour tout le monde et sans compte, la carte complète en **démonstration**, sur la même vue : tous les onglets et écrans (Messages, Gérer, MeshCore, Réglages…), avec les vrais messages des **canaux publics** seulement (clé par défaut, canal Public et canaux « # » de MeshCore ; jamais les canaux privés ni les messages directs). Les mots de passe, clés de canaux, adresses, contacts et comptes ne sont jamais envoyés ; les comptes, le journal, les sauvegardes et la mise à jour restent privés. Rien ne s'enregistre ni ne s'envoie par radio : chaque tentative affiche « Démonstration : rien n'est enregistré ni envoyé ». Pas de connexion ni d'inscription depuis la démo. Lien direct : `/?consultation`.
 - Le lien vers la carte complète (administration) n'apparaît qu'aux administrateurs connectés.
+- **Visiteurs étrangers : bandeau « Switch to the world map »** (désactivé par défaut). *Réglages › Réglages avancés › Affichage › « Proposer la carte monde aux visiteurs étrangers »* → **oui** : un visiteur dont le navigateur n'est pas en français (et qui n'a pas choisi le français dans la carte) voit, sur la carte et la page publique, un petit bandeau en anglais avec le bouton **Open the world map**. Il se place tout seul là où il ne cache ni la barre du haut, ni la recherche, ni les boutons (en bas au centre sur ordinateur, sous la recherche sur téléphone) et s'efface quand il n'y a plus de place. La croix ✕ le ferme pour de bon dans ce navigateur. L'adresse ouverte se règle dans « Adresse de la carte monde » (vide = page de l'édition monde sur GitHub).
+
+## Mur des donateurs
+Un **bandeau discret** en haut de la carte et de la page publique (💜) remercie ceux qui soutiennent le projet : nom abrégé (« 42BAR*** »), pays et, seulement si l'administrateur le choisit, le montant. Chaque visiteur peut le fermer d'un clic sur ✕ (il ne revient plus dans ce navigateur). Tout est **désactivé par défaut** : rien ne s'affiche tant qu'aucune source n'est activée.
+
+Réglages : *Outils › 📤 Carte publique et exports › Mur des donateurs* (administrateur). Deux sources indépendantes :
+- **HelloAsso** (dons à l'association Radio-club du Velay) : HelloAsso ne dit pas si un donateur accepte d'être montré publiquement, donc **aucun don n'apparaît automatiquement**. L'administrateur ajoute chaque don à la main (nom ou pseudonyme, pays, montant), avec la case **« Le donateur a accepté d'être affiché sur la carte »** obligatoire ; une entrée se retire d'un clic. Les identifiants d'API (créés sur admin.helloasso.com, rubrique API) servent seulement à vérifier que l'accès au formulaire fonctionne.
+- **GitHub Sponsors** : la carte lit les parrainages du compte GitHub indiqué avec un jeton à lecture seule (`read:user`) et n'affiche que les sponsors que GitHub marque **publics** ; les sponsors privés ne sont jamais montrés. Les sources sont relues toutes les heures (`DONATEURS_INTERVALLE_HEURES`, 1 à 24).
+
+Clé HelloAsso et jeton GitHub ne sont jamais renvoyés au navigateur ni écrits dans le journal : un secret déjà saisi apparaît comme « •••••• (inchangé) », et un champ laissé vide garde la valeur précédente. Les mêmes réglages existent dans le `.env` (`HELLOASSO_*`, `GITHUB_SPONSORS_*`) ; ceux faits depuis la carte sont enregistrés dans `/data/donateurs.json` et priment. Aucune adresse e-mail ni adresse postale n'est jamais lue.
 
 ## Favoris et « Mes nœuds »
 Dans la fiche d'un nœud, Meshtastic ou MeshCore (compte connecté) :
