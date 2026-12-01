@@ -7,7 +7,7 @@ Real-time map, monitoring and **remote administration** of a [Meshtastic](https:
 ## Where to start
 1. [[Installation|English-Installation]]: Docker, `.env`, setup wizard.
 2. [[Connect the network|English-Brancher le réseau]]: MQTT broker, channels.
-3. [[Connect a node|English-Connecter un module]]: Bluetooth, USB or IP address, and the [[agent|English-Agent Gaulix]].
+3. [[Connect a node|English-Connecter un module]]: Bluetooth, USB or IP address, and the [[agent|English-Agent]].
 4. Discover [[the map|English-La carte]].
 
 📸 **[[Screenshots|English-Aperçu-en-images]]**: the main screens in 18 pictures.
